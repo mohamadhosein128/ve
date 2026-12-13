@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>اولین | سامانه آموزش هوشمند</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-icon">A</span>
+      <div>
+        <h1>اولین</h1>
+        <small>سامانه هوشمند آموزش پایه هفتم</small>
+      </div>
+    </div>
+    <div class="top-label">نسخه حرفه‌ای و چالشی</div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div>
+        <span class="eyebrow">به دنیای یادگیری خوش آمدی</span>
+        <h2>باهوش‌تر یاد بگیر،<br><span>حرفه‌ای‌تر پیشرفت کن.</span></h2>
+        <p>آموزش عمیق، تمرین تحلیلی و آزمون‌های چالشی مخصوص پایه هفتم</p>
+      </div>
+      <div class="hero-symbol">✦</div>
+    </section>
+
+    <section class="stats">
+      <div class="stat-card">
+        <span>درس‌های گذرانده</span>
+        <strong id="completedCount">۰</strong>
+      </div>
+      <div class="stat-card">
+        <span>میانگین نمرات</span>
+        <strong id="averageScore">۰</strong>
+      </div>
+      <div class="stat-card">
+        <span>میزان پیشرفت</span>
+        <strong id="progressPercent">۰٪</strong>
+      </div>
+    </section>
+
+    <section id="homeSection">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">مسیر یادگیری</span>
+          <h2>درس موردنظرت رو انتخاب کن</h2>
+        </div>
+      </div>
+
+      <div class="course-grid">
+        <button class="course-card tech" data-course="tech">
+          <span class="course-icon">💻</span>
+          <h3>کاروفناوری</h3>
+          <p>رایانه، برنامه‌نویسی، فناوری و حل مسئله</p>
+          <span class="course-footer">۶ ترم آموزشی ←</span>
+        </button>
+
+        <button class="course-card english" data-course="english">
+          <span class="course-icon">🌍</span>
+          <h3>زبان انگلیسی</h3>
+          <p>گرامر، واژگان، مکالمه و درک مطلب</p>
+          <span class="course-footer">۶ ترم آموزشی ←</span>
+        </button>
+
+        <button class="course-card arabic" data-course="arabic">
+          <span class="course-icon">📚</span>
+          <h3>زبان عربی</h3>
+          <p>قواعد، ترجمه، فعل و تحلیل جمله</p>
+          <span class="course-footer">۶ ترم آموزشی ←</span>
+        </button>
+      </div>
+    </section>
+
+    <section id="termsSection" hidden>
+      <button class="back-button" id="backHome">← بازگشت به صفحه اصلی</button>
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">انتخاب مسیر</span>
+          <h2 id="courseTitle">ترم‌های آموزشی</h2>
+        </div>
+      </div>
+      <div id="termsGrid" class="terms-grid"></div>
+    </section>
+
+    <section id="lessonsSection" hidden>
+      <button class="back-button" id="backTerms">← بازگشت به ترم‌ها</button>
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">محتوای آموزشی</span>
+          <h2 id="termTitle">درس‌های این ترم</h2>
+        </div>
+      </div>
+      <div id="lessonsGrid" class="lessons-grid"></div>
+    </section>
+
+    <section id="studySection" hidden>
+      <button class="back-button" id="backLessons">← بازگشت به درس‌ها</button>
+      <article class="study-card">
+        <span class="eyebrow">آموزش تخصصی</span>
+        <h2 id="lessonTitle"></h2>
+        <div id="lessonContent" class="lesson-content"></div>
+        <button id="startExam" class="primary-button">شروع آزمون چالشی ←</button>
+      </article>
+    </section>
+
+    <section id="examSection" hidden>
+      <div class="exam-header">
+        <span class="eyebrow">آزمون تحلیلی و المپیادی</span>
+        <span id="questionCounter">سؤال ۱ از ۱۰</span>
+      </div>
+      <div class="progress-track">
+        <div id="examProgress" class="progress-fill"></div>
+      </div>
+      <article class="exam-card">
+        <h2 id="questionText"></h2>
+        <div id="optionsBox" class="options-box"></div>
+        <div id="feedback" class="feedback" hidden></div>
+        <button id="nextQuestion" class="primary-button" disabled>سؤال بعدی ←</button>
+      </article>
+    </section>
+
+    <section id="resultSection" hidden>
+      <article class="result-card">
+        <div class="result-icon">🏆</div>
+        <span class="eyebrow">نتیجه آزمون</span>
+        <h2>آفرین! آزمون تمام شد.</h2>
+        <strong id="finalScore" class="final-score">۰ از ۱۰</strong>
+        <p id="resultMessage"></p>
+        <button id="retryExam" class="primary-button">آزمون دوباره</button>
+        <button id="resultHome" class="back-button">بازگشت به صفحه اصلی</button>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    <p>اولین | یادگیری هوشمند، آینده روشن</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
